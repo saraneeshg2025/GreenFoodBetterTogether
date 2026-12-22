@@ -1,0 +1,6 @@
+import Link from "next/link";
+import { Leaf } from "lucide-react";
+
+export default function Login() {
+  return <main className="auth-page"><aside className="auth-aside"><Link className="brand" href="/" style={{color:"white"}}><span className="brand-mark" style={{background:"white",color:"#0B6B45"}}><Leaf size={20} fill="currentColor"/></span><span>CampusSync</span></Link><h2>Your campus,<br/>now hungrier.</h2><p>Join your college community and make every meal a shared experience.</p></aside><section className="auth-main"><div className="auth-card"><div className="eyebrow">Student sign in</div><h1>Welcome back</h1><p>Sign in to continue to your campus food space.</p><form><div className="field"><label>Email address</label><input type="email" placeholder="you@college.edu.in" defaultValue="aarav@college.edu.in"/></div><div className="field"><label>Password</label><input type="password" placeholder="Enter your password" defaultValue="CampusSync123!"/></div><Link className="primary-btn auth-submit" href="/student">Sign in</Link></form><div className="auth-foot"><Link href="/forgot-password">Forgot password?</Link><br/><br/>New to CampusSync? <Link href="/register">Create account</Link></div></div></section></main>;
+}
